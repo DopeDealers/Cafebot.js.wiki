@@ -1,3 +1,3 @@
-##Welcome to the Cafebot.js wiki!
+# Welcome to the Cafebot.js wiki!
  [Installation]()
  [Objects]()
